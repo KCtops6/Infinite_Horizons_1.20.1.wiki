@@ -1,9 +1,5 @@
 # Infinite Horizons 1.20.1 Wiki
 
-## [Home](Home)
-- Overview and Introduction
-- Key Features
-
 ## [Getting Started](Getting-Started)
 - Superflat Survival Tips
 - Early Game Resources
