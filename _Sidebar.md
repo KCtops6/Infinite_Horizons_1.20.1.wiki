@@ -1,8 +1,9 @@
-# Modded Super Flat Survival Wiki
+# Infinite Horizons Wiki
+1.20.1
 
 ## [Home](Home)
-### [Overview and Introduction](Overview and Introduction)
-### [Key Features](Key Features)
+- Overview and Introduction
+- Key Features
 
 ## [Getting Started](Getting-Started)
 - Superflat Survival Tips
