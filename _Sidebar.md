@@ -1,8 +1,8 @@
 # Modded Super Flat Survival Wiki
 
 ## [Home](Home)
-### Overview and Introduction
-### Key Features
+### [Overview and Introduction](Overview and Introduction)
+### [Key Features](Key Features)
 
 ## [Getting Started](Getting-Started)
 - Superflat Survival Tips
