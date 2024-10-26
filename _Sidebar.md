@@ -1,7 +1,7 @@
 # Modded Super Flat Survival Wiki
 
 ### [Home](Home)
-- Overview and Introduction
+- [Overview and Introduction]Overview and Introduction
 - Key Features
 
 ### [Getting Started](Getting-Started)
