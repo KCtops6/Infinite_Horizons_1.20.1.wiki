@@ -1,5 +1,4 @@
-# Infinite Horizons Wiki
-## 1.20.1
+# Infinite Horizons 1.20.1 Wiki
 
 ## [Home](Home)
 - Overview and Introduction
