@@ -1,9 +1,7 @@
 # Infinite Horizons 1.20.1 Wiki
 
 ## [Getting Started](Getting-Started)
-- Superflat Survival Tips
-- Early Game Resources
-- Essential Challenges
+### [Villager Trading](Villager-Trading)
 
 ## [Questline Summary](Questline-Summary)
 - Progression Goals
