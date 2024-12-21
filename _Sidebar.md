@@ -2,6 +2,6 @@
 
 ## [Getting Started](Getting-Started)
 ### [Villager Trading](Villager-Trading)
-#### [Vanilla Villagers](Vanilla-Villagers)
-#### [Modded Villagers](Modded-Villagers)
-#### [Infinite Horizons Villagers](Infinite-Horizons-Villagers)
+#### Vanilla Villagers
+#### Modded Villagers
+#### Infinite Horizons Villagers
