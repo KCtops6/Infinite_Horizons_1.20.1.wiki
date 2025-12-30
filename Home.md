@@ -1,5 +1,8 @@
-Embark on a journey beyond the limits of the ordinary with "Infinite Horizons," a modded superflat survival experience that shatters the boundaries of conventional Minecraft gameplay. Immerse yourself in a world where the possibilities are as boundless as the sky above, and the challenges are as diverse as the mods that await you.
-
-"Infinite Horizons" is an expansive Minecraft modpack that offers a boundless journey of creativity and exploration. Set in a classic superflat world with endless skies, this kitchen-sink style modpack combines the essence of skyblock challenges (such as cobblestone and material generation) with the rich diversity of modded gameplay. Delve into a realm where villagers play a pivotal role, fostering a dynamic interaction between players and NPC communities. With a vast array of mods at your disposal, from technology to magic, "Infinite Horizons" invites you to forge your own path, shaping the landscape and unraveling the potential of the modded space.
-
-Do you want to enjoy "Infinite Horizons" with your friends? Opt for BisectHosting for all your server needs! New customers can use KCtops6 to save 25% on their first month of any gaming server. With their 24/7 support, you can sit back and enjoy a hassle-free gaming experience.
+# Infinite Horizons
+## Overview
+[Infinite Horizons](https://www.curseforge.com/minecraft/modpacks/modded-super-flat-survival) is a pseudo-skyblock kitchen sink modpack for 1.20.1. It is designed for the player to gather resources starting from a standard superflat world with villages. The nether and end dimensions are unlocked once you have made significant progression in the game. Most resources, even ones that you would usually only find in the nether and end, can be obtained in the overworld through various means.
+If you would like to reach out about this modpack, please use one of the following mediums of communication.
+- [Issues Page](https://github.com/KCtops6/Infinite_Horizons_1.20.1/issues)
+- [Discord](discord.gg/32Wf7NyvA6)
+- [YouTube](https://www.youtube.com/channel/UCJ7gq2fPgKFPZ409Yxy3-sQ/)
+- [CurseForge](https://www.curseforge.com/minecraft/modpacks/modded-superflat-survival/comments)
