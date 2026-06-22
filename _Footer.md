@@ -3,4 +3,4 @@ Explore beyond the ordinary with endless creativity and immersive challenges.
 
 Need a server to play with friends? Check out [BisectHosting](https://www.bisecthosting.com/) and use code KCtops6 to save 25% on your first month!
 
-@ 2025 KCtops6
+@ 2026 KCtops6
