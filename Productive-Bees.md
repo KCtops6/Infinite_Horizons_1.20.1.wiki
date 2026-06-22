@@ -35,7 +35,7 @@ Different blocks attract different bees. Use this quick-reference guide to targe
 | **Cherry Log** | Blue Banded Bee, Neon Cuckoo Bee |
 | **Mangrove Log** | Green Carpenter Bee |
 
-### 🪨 Earth & Terrain
+### Earth & Terrain
 | Block | Attracted Bees |
 | :--- | :--- |
 | **Stone** | Mason Bee, Digger Bee |
