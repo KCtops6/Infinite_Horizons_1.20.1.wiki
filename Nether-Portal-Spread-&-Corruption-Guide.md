@@ -49,10 +49,8 @@ Dense stone structures undergo violent heat and chemical changes, occasionally y
 Overworld trees mutate into giant Nether fungi. Trees are categorized by whether they mutate into **Crimson** (Red) or **Warped** (Cyan) growth:
 
 ### Crimson Mutation (Oak, Spruce, Acacia)
-* **Oak Log / Spruce Log / Acacia Log** $
-ightarrow$ **Crimson Stem** *(100%)*
-* **Oak Leaves / Spruce Leaves / Acacia Leaves** $
-ightarrow$ **Nether Wart Block** *(100%)*
+* **Oak Log / Spruce Log / Acacia Log** -> **Crimson Stem** *(100%)*
+* **Oak Leaves / Spruce Leaves / Acacia Leaves** -> **Nether Wart Block** *(100%)*
 
 ### Warped Mutation (Birch, Jungle, Dark Oak)
 * **Birch Log / Jungle Log / Dark Oak Log** $
@@ -72,11 +70,3 @@ Lesser foliage and delicate plant life adapt to the harsh Nether climate.
 | **Fern** | Nether Sprouts | 100% | Ferns transform into Nether Sprouts. |
 | **Wheat** | Nether Wart | 100% | Agricultural crops decay into Nether Wart. |
 | **Sea Lantern** | Glowstone | 100% | Aquatic light sources become molten Glowstone. |
-
----
-
-## Survival Tips & Mitigation
-
-* **Protecting Buildings:** If you build your base out of **Sandstone**, **Stone Bricks**, or **Wood**, be aware that portal spread will alter their block types over time.
-* **Mining Quartz & Gold:** Setting up a portal in a dense stone cave creates an automated passive generator for **Nether Quartz Ore** and **Magma Blocks** over time.
-* **Fungi Farming:** Plant groves of Oak or Birch trees near a portal to automatically farm Crimson Stems, Warped Stems, and Wart Blocks without visiting the Nether.
